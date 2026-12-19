@@ -1,7 +1,7 @@
-# PortSwigger BApp Store Submission — CleanPoC
+# PortSwigger BApp Store Submission — CleanPoC – HTTP Request Sanitiser & Exporter
 
 ## Extension Name
-**CleanPoC**
+**CleanPoC – HTTP Request Sanitiser & Exporter**
 
 ## Short Summary (One-Liner)
 Turn raw Burp Suite HTTP requests and responses into sanitized, print-ready Light-Mode Proofs of Concept (Markdown, HTML, redacted `cURL`, and 2x-DPI PNG) in one click—100% offline.

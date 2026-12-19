@@ -7,7 +7,7 @@ plugins {
 }
 
 group = "com.cleanpoc"
-version = "1.0.0"
+version = "1.0.1"
 
 repositories {
     mavenCentral()
@@ -49,7 +49,7 @@ tasks.named<ShadowJar>("shadowJar") {
     mergeServiceFiles()
     manifest {
         attributes(
-            "Implementation-Title" to "CleanPoC",
+            "Implementation-Title" to "CleanPoC – HTTP Request Sanitiser & Exporter",
             "Implementation-Version" to project.version,
         )
     }

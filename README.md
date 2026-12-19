@@ -1,6 +1,6 @@
-# CleanPoC
+# CleanPoC – HTTP Request Sanitiser & Exporter
 
-**CleanPoC** is a lightweight, offline-first **Burp Suite** extension built on the modern **Montoya API** that transforms raw HTTP requests and responses into sanitized, print-ready penetration-testing proofs of concept (PoCs) in one click.
+**CleanPoC – HTTP Request Sanitiser & Exporter** is a lightweight, offline-first **Burp Suite** extension built on the modern **Montoya API** that transforms raw HTTP requests and responses into sanitized, print-ready penetration-testing proofs of concept (PoCs) in one click.
 
 ## Problem Solved
 
@@ -73,7 +73,7 @@ build/libs/CleanPoC.jar
 2. Navigate to **Extensions -> Installed** and click **Add**.
 3. Set **Extension type** to **Java**.
 4. Select `build/libs/CleanPoC.jar` and click **Next**.
-5. Verify `CleanPoC loaded (Montoya API, offline-first).` appears in the Output tab and the **CleanPoC** Suite tab is active.
+5. Verify `CleanPoC – HTTP Request Sanitiser & Exporter loaded (Montoya API, offline-first).` appears in the Output tab and the **CleanPoC** Suite tab is active.
 
 ## Security & Offline-First Guarantee
 

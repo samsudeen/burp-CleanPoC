@@ -49,7 +49,7 @@ class CleanPoCExtension : BurpExtension {
             api = api,
         )
 
-        api.userInterface().registerSuiteTab(EXTENSION_NAME, uiTab)
+        api.userInterface().registerSuiteTab(TAB_CAPTION, uiTab)
         api.userInterface().registerContextMenuItemsProvider(
             CleanPoCContextMenuProvider(
                 api = api,
@@ -284,7 +284,8 @@ class CleanPoCExtension : BurpExtension {
     }
 
     companion object {
-        const val EXTENSION_NAME = "CleanPoC"
+        const val EXTENSION_NAME = "CleanPoC – HTTP Request Sanitiser & Exporter"
+        const val TAB_CAPTION = "CleanPoC"
 
         private val BINARY_CONTENT_TYPE_PREFIXES = listOf(
             "image/",

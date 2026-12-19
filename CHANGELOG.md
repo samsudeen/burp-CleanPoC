@@ -1,6 +1,11 @@
 # Changelog
 
-All notable changes to **CleanPoC** are documented in this file.
+All notable changes to **CleanPoC – HTTP Request Sanitiser & Exporter** are documented in this file.
+
+## [1.0.1] - 2026-12-19
+
+### Changed
+- Updated extension display name to **`CleanPoC – HTTP Request Sanitiser & Exporter`** across `CleanPoCExtension` (`api.extension().setName`), JAR manifest, and documentation per PortSwigger BApp Store review feedback so visitors can immediately understand its purpose (keeping the Suite tab caption compact as `CleanPoC`).
 
 ## [1.0.0] - 2026-12-19
 
